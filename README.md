@@ -84,6 +84,11 @@ Add multiple model comparison
 User authentication and history of predictions
 
 📄 License
-This project is open for learning. Feel free to explore the code!
+Feel free to explore the code!
+This project is proprietary and is not licensed for public use.
+All rights reserved.
+
+You may not use, copy, modify, or distribute this code without explicit permission.
+
 
 Built with ❤️ by the team using Python, Machine Learning & Streamlit
